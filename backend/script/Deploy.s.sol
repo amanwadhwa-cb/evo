@@ -12,7 +12,7 @@ contract Deploy is Script {
         vm.startBroadcast();
 
         // address owner = msg.sender;
-        address owner = 0x0BFc799dF7e440b7C88cC2454f12C58f8a29D986; // EOA
+        address owner = 0x323fF1e151Ab9c5b82C970C02Fcb299E1C0da098; // EOA
         // address owner = 0x2B654aB28f82a2a4E4F6DB8e20791E5AcF4125c6; // webapp wallet
         new Attendance(owner);
 
