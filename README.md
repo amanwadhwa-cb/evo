@@ -7,6 +7,8 @@
 
 # Onchain App Template
 
+BANG
+
 An Onchain App Template built with [OnchainKit](https://onchainkit.xyz), ready for deployment on Vercel.
 
 Demo: https://onchain-app-template.vercel.app
